@@ -13,6 +13,6 @@ This Charter was created using the shared team goals for this course, as well as
 
 ## Product Mission Statement
 
->Team 205 designs precision plant monitoring systems using light, temperature, and mositure sensing with automated watering, cooling, and shading. By pushing the boundaries of environmental control and plant care, we deliver real-world value to amateur hobbyists and professional gardeners alike.
+>Team 205 designs precision plant monitoring systems using temperature sensing with automated cooling. By pushing the boundaries of environmental control and plant care, we deliver real-world value to amateur hobbyists and professional gardeners alike.
 
 This mission statement was devised based on each of our shared hopes for the project, as well as how we would like our product to be recieved by patrons. We want to exemplify industry-standard technology and practices while also making sure the consumer is interested in the product.
