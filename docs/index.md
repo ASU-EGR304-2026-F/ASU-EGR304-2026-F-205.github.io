@@ -13,6 +13,7 @@ Fall 2026<br>
 **EGR 304**<br>
 Dr. Kevin Nichols<br>
   
+![Group PCB](image/GroupPCBImage.png){style="width:768px;"}
 
 </center>
 
